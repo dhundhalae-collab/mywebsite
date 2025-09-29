@@ -1,0 +1,124 @@
+<!doctype html>
+
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>My Starter Site</title>
+  <meta name="description" content="A simple starter website optimized for content and ads." />
+  <!-- Tailwind via CDN for quick styling -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    /* Small extra tweaks */
+    .container { max-width: 1024px; }
+  </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+  <header class="bg-white shadow-sm sticky top-0 z-10">
+    <div class="container mx-auto px-4 py-4 flex items-center justify-between">
+      <div class="flex items-center gap-3">
+        <div class="w-10 h-10 bg-indigo-600 rounded flex items-center justify-center text-white font-bold">M</div>
+        <div>
+          <h1 class="text-lg font-semibold">My Starter Site</h1>
+          <p class="text-xs text-gray-500">Useful content. Real visitors.</p>
+        </div>
+      </div>
+      <nav class="hidden md:flex gap-6 text-sm">
+        <a href="#" class="hover:text-indigo-600">Home</a>
+        <a href="#blog" class="hover:text-indigo-600">Blog</a>
+        <a href="#about" class="hover:text-indigo-600">About</a>
+        <a href="#contact" class="hover:text-indigo-600">Contact</a>
+      </nav>
+      <button class="md:hidden p-2 rounded border" id="menuBtn">Menu</button>
+    </div>
+  </header>  <main class="container mx-auto px-4 py-8">
+    <!-- Hero -->
+    <section class="grid md:grid-cols-2 gap-8 items-center">
+      <div>
+        <h2 class="text-3xl font-extrabold mb-4">Start publishing helpful content — and monetize it.</h2>
+        <p class="text-gray-600 mb-6">This starter page includes a clean layout for articles, a place for ad units, and a contact form. Customize the content, add posts, grow traffic, then apply for Google AdSense.</p>
+        <a href="#blog" class="inline-block bg-indigo-600 text-white px-4 py-2 rounded">See blog samples</a>
+      </div>
+      <div class="bg-white rounded shadow p-6">
+        <h3 class="font-semibold mb-3">Quick stats</h3>
+        <ul class="text-sm text-gray-600 space-y-2">
+          <li>✅ Mobile-friendly</li>
+          <li>✅ SEO-friendly structure</li>
+          <li>✅ Placeholder for ad units</li>
+        </ul>
+        <!-- Ad placeholder: replace with AdSense code when approved -->
+        <div class="mt-6 p-4 border rounded text-center text-gray-500">Ad unit placeholder — insert AdSense code here after approval</div>
+      </div>
+    </section><!-- Blog list -->
+<section id="blog" class="mt-12">
+  <h3 class="text-2xl font-bold mb-4">Recent Posts</h3>
+  <div class="grid md:grid-cols-2 gap-6">
+    <article class="bg-white rounded shadow p-5">
+      <h4 class="font-semibold text-lg">How to Start a Website (Beginner’s Guide)</h4>
+      <p class="text-sm text-gray-600 mt-2">Step-by-step basics: choose a platform, write content, get traffic, apply for ads.</p>
+      <a class="text-indigo-600 text-sm mt-3 inline-block" href="#">Read more →</a>
+    </article>
+
+    <article class="bg-white rounded shadow p-5">
+      <h4 class="font-semibold text-lg">5 Content Ideas That Get Clicks</h4>
+      <p class="text-sm text-gray-600 mt-2">Practical, shareable post ideas you can publish this week.</p>
+      <a class="text-indigo-600 text-sm mt-3 inline-block" href="#">Read more →</a>
+    </article>
+  </div>
+</section>
+
+<!-- Newsletter / Signup (non-functional placeholder) -->
+<section class="mt-12 bg-indigo-50 border rounded p-6 flex flex-col md:flex-row items-center justify-between">
+  <div>
+    <h4 class="font-semibold text-lg">Grow your audience</h4>
+    <p class="text-sm text-gray-600">Collect emails and send updates. (You can integrate Mailchimp, ConvertKit, or any provider later.)</p>
+  </div>
+  <form class="mt-4 md:mt-0 flex gap-2">
+    <input class="rounded px-3 py-2 border w-full md:w-auto" placeholder="Your email" />
+    <button class="bg-indigo-600 text-white px-4 py-2 rounded">Subscribe</button>
+  </form>
+</section>
+
+<!-- About -->
+<section id="about" class="mt-12">
+  <h3 class="text-2xl font-bold mb-4">About this site</h3>
+  <p class="text-gray-600">This is a starter template I prepared for you. Replace the logo, change text, add posts, and when your content is original and you have real traffic, apply for Google AdSense to start showing ads.</p>
+</section>
+
+<!-- Contact -->
+<section id="contact" class="mt-12">
+  <h3 class="text-2xl font-bold mb-4">Contact</h3>
+  <form class="bg-white rounded shadow p-6 grid gap-4 md:grid-cols-2">
+    <input placeholder="Your name" class="border rounded px-3 py-2" />
+    <input placeholder="Your email" class="border rounded px-3 py-2" />
+    <textarea placeholder="Message" class="border rounded px-3 py-2 md:col-span-2"></textarea>
+    <button class="bg-indigo-600 text-white px-4 py-2 rounded md:col-span-2">Send message</button>
+  </form>
+</section>
+
+  </main>  <footer class="bg-white border-t mt-12">
+    <div class="container mx-auto px-4 py-6 flex flex-col md:flex-row justify-between items-center text-sm text-gray-600">
+      <div>© <span id="year"></span> My Starter Site</div>
+      <div class="flex gap-4 mt-3 md:mt-0">
+        <a href="#" class="hover:text-indigo-600">Privacy</a>
+        <a href="#" class="hover:text-indigo-600">Terms</a>
+      </div>
+    </div>
+  </footer>  <script>
+    // small JS: update year and menu toggle
+    document.getElementById('year').textContent = new Date().getFullYear();
+    document.getElementById('menuBtn').addEventListener('click', function(){
+      alert('Use the top nav on larger screens. This is a simple starter template.');
+    });
+  </script>  <!--
+    HOW TO USE & NEXT STEPS
+    1) Save this file as `index.html` and open in a browser to preview.
+    2) Replace text, logo, and sample posts with your real content.
+    3) When you have original content and some traffic, apply for Google AdSense.
+       After approval, paste your AdSense <script> code where the "Ad unit placeholder" is.
+    4) Hosting options:
+       - Free: GitHub Pages (static), Blogger (if you prefer Google-owned platform)
+       - Cheap & professional: shared hosting + WordPress, or Netlify / Vercel for static
+    5) If you want, I can customize the site (colors, logo, niche content) — tell me what you want.
+  --></body>
+</html>
